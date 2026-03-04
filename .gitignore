@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+
+# Project data
+data/
+pcaps/
+hashes/
+wordlists/
+
+# Config with secrets (keep config.toml.example instead)
+# config.toml  # uncomment if you store credentials in config.toml
+
+# SQLite WAL artifacts
+*.db-wal
+*.db-shm
+
+# Textual
+.textual/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo

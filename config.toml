@@ -1,0 +1,23 @@
+[paths]
+pcap_dir     = "./pcaps"
+hash_dir     = "./hashes"
+wordlist_dir = "./wordlists"
+db_path      = "./data/bootsy.db"
+
+[wordlists]
+# Paths outside wordlist_dir to also include in the dropdown
+extra = [
+    "/usr/share/wordlists/rockyou.txt"
+]
+
+[hashcat]
+binary      = "hashcat"
+potfile     = "~/.hashcat/hashcat.potfile"
+extra_flags = []
+
+[pwnagotchi]
+default_host       = "10.0.0.2"
+default_user       = "pi"
+default_key        = "~/.ssh/id_rsa"
+remote_pcap_dir    = "/root/handshakes"
+auto_audit_on_sync = true
